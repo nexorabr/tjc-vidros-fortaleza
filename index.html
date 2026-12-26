@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>TJC Vidros | Vidraçaria em Fortaleza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--mar:#0b1f2d;--mar2:#12303f;--coral:#ef5a3c;--areia:#f1ede4;--tx:#13232c;--gelo:#cfe3e6}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Karla,sans-serif;color:var(--tx);background:var(--areia);font-size:17px;line-height:1.55}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Familjen Grotesk',sans-serif;line-height:1.05;letter-spacing:-.01em}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+.btn{display:inline-block;background:var(--coral);color:#fff;font-weight:700;padding:16px 26px;border-radius:4px;text-decoration:none;font-family:'Familjen Grotesk',sans-serif;font-size:18px}
+.btn.ghost{background:transparent;border:2px solid #cfe3e6;color:#fff}
+.top{background:var(--mar);color:#fff;display:grid;grid-template-columns:minmax(0,1fr);}
+.top .ph{order:-1;aspect-ratio:4/4.2;overflow:hidden}.top .ph img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:34px 20px 44px}
+.eb{color:#ffb4a3;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-bottom:14px}
+.top h1{font-size:clamp(40px,11vw,76px);font-weight:700;margin-bottom:18px}
+.top p.l{color:#d6e6e8;font-size:19px;max-width:34em;margin-bottom:26px}
+.bt{display:flex;flex-wrap:wrap;gap:12px}
+.nota{background:var(--coral);color:#fff;font-family:'Familjen Grotesk',sans-serif}
+.nota .w{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;justify-content:space-between;padding:18px 0}
+.nota b{font-size:34px}.nota span{font-size:18px;font-weight:500}
+section{padding:72px 0}
+h2{font-size:clamp(32px,8vw,56px);margin-bottom:14px;font-weight:700}
+.sub{max-width:36em;margin-bottom:36px;color:#3a4d56}
+.sv{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-bottom:28px;background:#fff;border-radius:4px;overflow:hidden}
+.sv .pic{aspect-ratio:4/4.4;overflow:hidden;background:var(--mar2)}.sv .pic img{width:100%;height:100%;object-fit:cover}
+.sv .tx{padding:26px 22px 30px}.sv .n{color:var(--coral);font-family:'Familjen Grotesk',sans-serif;font-weight:700;font-size:15px;letter-spacing:.1em}
+.sv h3{font-size:32px;margin:6px 0 10px}.sv p{margin-bottom:18px;color:#3a4d56}
+.lk{display:inline-block;color:var(--mar);font-weight:700;border-bottom:3px solid var(--coral);text-decoration:none;padding-bottom:2px}
+.frase{background:var(--mar);color:#fff;text-align:left}
+.frase p{font-family:'Familjen Grotesk',sans-serif;font-size:clamp(30px,7.2vw,60px);line-height:1.1;font-weight:600;max-width:20em}
+.frase small{display:block;margin-top:22px;color:#a9c4c9;font-size:16px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g{aspect-ratio:3/4;overflow:hidden;background:var(--mar2)}.g img{width:100%;height:100%;object-fit:cover}
+.g1,.g4{aspect-ratio:3/4.4}
+.pas{background:#e3ddd0}
+.ps{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;counter-reset:p}
+.ps li{list-style:none;background:#fff;padding:26px 22px;border-left:6px solid var(--coral);counter-increment:p}
+.ps li:before{content:"0" counter(p);font-family:'Familjen Grotesk',sans-serif;font-size:44px;font-weight:700;color:var(--coral);display:block;line-height:1}
+.ps h3{font-size:25px;margin:8px 0 6px}
+.av{background:var(--mar);color:#fff}
+.av h2{color:#fff}.av .sub{color:#b7d0d4}
+.rvs{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.rv{background:var(--mar2);padding:26px 22px;border-top:4px solid var(--coral)}
+.st{color:#ffb4a3;letter-spacing:3px;font-size:20px;margin-bottom:10px}
+.rv blockquote{font-size:18px;color:#eef5f6;margin-bottom:14px}.rv figcaption{color:#a9c4c9;font-size:15px}
+.ped form{background:#fff;padding:26px 20px;border-radius:4px;max-width:720px}
+fieldset{border:0;padding:0;margin-bottom:18px}legend{font-family:'Familjen Grotesk',sans-serif;font-weight:700;font-size:22px;margin-bottom:12px}
+fieldset label{display:flex;align-items:center;gap:12px;border:2px solid #d5d0c4;padding:14px;margin-bottom:8px;border-radius:4px;cursor:pointer;font-weight:500}
+fieldset label:has(input[type=checkbox]:checked){border-color:var(--coral);background:#fdece7}
+fieldset label:has(:focus-visible){outline:3px solid var(--mar);outline-offset:2px}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--coral)}
+form>label{font-weight:700;display:block;margin-bottom:6px}
+input[type=text]{width:100%;padding:14px;border:2px solid #d5d0c4;border-radius:4px;font:inherit;margin-bottom:18px}
+[data-msg]{background:#eef3f1;padding:14px;border-radius:4px;margin-bottom:18px;font-size:16px}
+.duv{background:#e3ddd0}
+details{background:#fff;margin-bottom:10px;padding:0 20px;border-radius:4px}
+summary{cursor:pointer;padding:18px 0;font-weight:700;font-family:'Familjen Grotesk',sans-serif;font-size:20px}
+details p{padding-bottom:18px;color:#3a4d56}
+.hor{background:var(--mar);color:#fff}.hor h2{color:#fff}
+.hg{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.hor h3{font-size:20px;color:#ffb4a3;margin-bottom:8px}
+.hor table{border-collapse:collapse;width:100%;max-width:420px}.hor td{padding:8px 0;border-bottom:1px solid #2a4756}.hor td:last-child{text-align:right}
+.hor a.mp{color:#fff}
+footer{background:#07151e;color:#a9c4c9;padding:28px 0 110px;font-size:15px}
+.fx{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .35s}
+.fx.on{transform:none}.fx a{display:block;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+@media(min-width:820px){
+ .top{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:88vh}
+ .top .ph{order:2;aspect-ratio:auto;height:100%}.top .tx{align-self:center;padding:60px 6vw 60px max(20px,calc((100vw - 1120px)/2))}
+ .sv{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:stretch}.sv.inv .pic{order:2}.sv .pic{aspect-ratio:auto;min-height:460px}
+ .sv .tx{align-self:center;padding:40px}
+ .gal{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .ps{grid-template-columns:repeat(3,minmax(0,1fr))}.rvs{grid-template-columns:repeat(2,minmax(0,1fr))}.hg{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fx{display:none}
+}
+</style></head><body>
+<header class="top"><div class="ph"><img src="img/hero.jpg" alt="Box de vidro e espelho instalados pela TJC Vidros"></div>
+<div class="tx"><div class="eb" data-abre="0">Vidraçaria · Papicu, Fortaleza</div>
+<h1 data-abre="1">Vidro sob medida, instalado em Fortaleza.</h1>
+<p class="l" data-abre="2">Box, espelhos, vitrines, portas e fechamentos em vidro. Manda a foto do que precisa no WhatsApp e pede o orçamento.</p>
+<div class="bt" data-abre="3"><a data-btn class="btn" href="https://wa.me/5585996710490?text=Oi%2C%20TJC%20Vidros%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div></div></header>
+<div class="nota"><div class="w"><div><b>4,9</b> <span>★ no Google</span></div><span>111 avaliações de clientes</span></div></div>
+<section id="servicos"><div class="w"><h2>O que a TJC faz</h2><p class="sub">Cinco serviços em vidro, todos com trabalho feito pela equipe.</p>
+<article class="sv "><div class="pic" data-entra="foto"><img src="img/s-box.jpg" alt="Box de banheiro" loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Box de banheiro</h3><p>Box de vidro para o banheiro, com perfil e ferragem no acabamento do ambiente.</p><a data-btn class="lk" href="https://wa.me/5585996710490?text=Oi%2C%20TJC%20Vidros%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20box%20de%20banheiro." target="_blank" rel="noopener">Pedir orçamento</a></div></article>
+<article class="sv inv"><div class="pic" data-entra="foto"><img src="img/s-espelho.jpg" alt="Espelhos" loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Espelhos</h3><p>Espelhos sob medida, de lavabo a parede inteira, inclusive painéis facetados.</p><a data-btn class="lk" href="https://wa.me/5585996710490?text=Oi%2C%20TJC%20Vidros%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20espelho." target="_blank" rel="noopener">Pedir orçamento</a></div></article>
+<article class="sv "><div class="pic" data-entra="foto"><img src="img/s-vitrine.jpg" alt="Vitrines e prateleiras de vidro" loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Vitrines e prateleiras de vidro</h3><p>Vitrine de vidro com prateleiras, para loja, escritório ou sala.</p><a data-btn class="lk" href="https://wa.me/5585996710490?text=Oi%2C%20TJC%20Vidros%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20vitrine%20ou%20prateleira%20de%20vidro." target="_blank" rel="noopener">Pedir orçamento</a></div></article>
+<article class="sv inv"><div class="pic" data-entra="foto"><img src="img/s-porta.jpg" alt="Portas e divisórias" loading="lazy"></div><div class="tx"><span class="n">04</span><h3>Portas e divisórias</h3><p>Porta de correr e divisória de vidro, liso ou jateado.</p><a data-btn class="lk" href="https://wa.me/5585996710490?text=Oi%2C%20TJC%20Vidros%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20porta%20ou%20divis%C3%B3ria%20de%20vidro." target="_blank" rel="noopener">Pedir orçamento</a></div></article>
+<article class="sv "><div class="pic" data-entra="foto"><img src="img/s-cobertura.jpg" alt="Fechamento em vidro" loading="lazy"></div><div class="tx"><span class="n">05</span><h3>Fechamento em vidro</h3><p>Fechamento de varanda, área gourmet ou terraço com vidro de piso a teto.</p><a data-btn class="lk" href="https://wa.me/5585996710490?text=Oi%2C%20TJC%20Vidros%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20fechamento%20em%20vidro." target="_blank" rel="noopener">Pedir orçamento</a></div></article>
+</div></section>
+<section class="frase"><div class="w"><p data-palavras>Vidro bem medido e bem instalado muda o ambiente inteiro.</p><small>Clientes contam isso nas avaliações do Google.</small></div></section>
+<section id="trabalhos"><div class="w"><h2>Trabalhos feitos</h2><p class="sub">Fotos de trabalhos da TJC: box, espelho, vitrine, porta e fechamento em vidro.</p><div class="gal"><div class="g g1"><img src="img/g1.jpg" alt="Trabalho feito pela TJC Vidros" loading="lazy"></div><div class="g g2"><img src="img/g2.jpg" alt="Trabalho feito pela TJC Vidros" loading="lazy"></div><div class="g g3"><img src="img/g3.jpg" alt="Trabalho feito pela TJC Vidros" loading="lazy"></div><div class="g g4"><img src="img/g4.jpg" alt="Trabalho feito pela TJC Vidros" loading="lazy"></div><div class="g g5"><img src="img/g5.jpg" alt="Trabalho feito pela TJC Vidros" loading="lazy"></div><div class="g g6"><img src="img/g6.jpg" alt="Trabalho feito pela TJC Vidros" loading="lazy"></div></div></div></section>
+<section class="pas"><div class="w"><h2>Como funciona</h2><p class="sub">Pedir é simples e começa pelo celular.</p>
+<ol class="ps" style="padding:0"><li><h3>Manda a mensagem</h3><p>Conta o que precisa e, se puder, manda uma foto do local no WhatsApp.</p></li><li><h3>Recebe o orçamento</h3><p>A equipe responde com o orçamento para o seu caso.</p></li><li><h3>Serviço feito</h3><p>Combinado o orçamento, o serviço é feito e instalado.</p></li></ol></div></section>
+<section class="av"><div class="w"><h2>Quem já fechou com a TJC</h2><p class="sub">Avaliações de 5 estrelas, no Google.</p><div class="rvs"><figure class="rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Entrei em contato com a empresa na segunda-feira, fizeram a medição no mesmo dia, na terça-feira já estava com box instalado. Trabalho e produto excelente.<br>Quando estiver pronto farei outro banheiro com eles.</blockquote><figcaption>Pedro B. · no Google</figcaption></figure><figure class="rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Estou muito satisfeita com o serviço da TJC Vidraçaria. O atendimento com a Camila foi maravilhoso do começo ao fim, e o serviço foi feito com muito zelo e cuidado, além da ótima qualidade e do preço justo com diversas formas de pagamento. Da para ver o comprometimento que todos os colaboradores tem com o trabalho e com o cliente.</blockquote><figcaption>Sônia B. · no Google</figcaption></figure><figure class="rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Perfeito! Serviço rapido, excelente custo benefício, atendimento maravilhoso.<br>O espelho do lavabo ficou belissimo! Amamos!</blockquote><figcaption>Lariane R. · no Google</figcaption></figure><figure class="rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Excelente serviço, com garantia, super pontuais, recomendo. Nota 10!</blockquote><figcaption>André O. · no Google</figcaption></figure></div></div></section>
+<section class="ped" id="pedido"><div class="w"><h2>Monte o pedido de orçamento</h2><p class="sub">Marque o que precisa e a mensagem já sai pronta no WhatsApp.</p>
+<form data-pedido="5585996710490" data-oi="Oi, TJC Vidros! Vim pelo site e quero" data-verbo="pedir" data-vazio="pedir um orçamento" data-fim="Pode me passar um orçamento?">
+<fieldset><legend>O que você precisa?</legend><label><input type="checkbox" value="Box de banheiro">Box de banheiro</label><label><input type="checkbox" value="Espelho">Espelho</label><label><input type="checkbox" value="Vitrine ou prateleira de vidro">Vitrine ou prateleira de vidro</label><label><input type="checkbox" value="Porta ou divisória de vidro">Porta ou divisória de vidro</label><label><input type="checkbox" value="Fechamento em vidro">Fechamento em vidro</label></fieldset>
+<label for="det">Bairro e o que precisa</label><input id="det" type="text" maxlength="160" placeholder="Ex.: Aldeota, box de 1,20 m">
+<p data-msg aria-live="polite">Oi, TJC Vidros! Vim pelo site e quero pedir um orçamento.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5585996710490" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="w"><h2>Dúvidas</h2><p class="sub">As respostas mais comuns.</p>
+<details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp: use o botão desta página ou monte o pedido acima. Se puder, mande uma foto do local.</p></details>
+<details><summary>Onde vocês atendem?</summary><p>A loja fica no Papicu, em Fortaleza. Para saber se atendem o seu bairro, pergunte no WhatsApp.</p></details>
+<details><summary>Quanto custa?</summary><p>Depende do serviço e da medida. Peça o orçamento pelo WhatsApp.</p></details>
+<details><summary>Qual o horário de atendimento?</summary><p>De segunda a sexta, das 9h às 18h. Sábado e domingo fechado.</p></details>
+<details><summary>Posso ir até a loja?</summary><p>Sim, o endereço está logo abaixo: R. Des. Lauro Nogueira, 311, Papicu.</p></details></div></section>
+<section class="hor" id="contato"><div class="w hg"><div><h2>Horário e endereço</h2><table><tr><td>Segunda a sexta</td><td>9h às 18h</td></tr><tr><td>Sábado</td><td>Fechado</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table></div>
+<div><h3>Endereço</h3><p>R. Des. Lauro Nogueira, 311<br>Papicu, Fortaleza - CE, 60175-055</p><br><h3>WhatsApp</h3><p><a class="mp" href="https://wa.me/5585996710490">(85) 99671-0490</a></p></div></div></section>
+<footer><div class="w">TJC Vidros · Vidraçaria Fortaleza, vidros em geral · Papicu, Fortaleza - CE</div></footer>
+<div class="fx" id="fx"><a data-btn class="btn" href="https://wa.me/5585996710490?text=Oi%2C%20TJC%20Vidros%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+<script>const f=document.getElementById('fx');addEventListener('scroll',()=>f.classList.toggle('on',scrollY>700),{passive:true});</script>
+<script src="kit.js" defer></script></body></html>
